@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, software engineer, .NET and distributed systems. A module and its outbox commit in one transaction, a broker delivers at least once, and an idempotent consumer applies the message once.">
+  <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, software engineer. I turn monoliths into modules.">
 </picture></p>
 
 <p>
