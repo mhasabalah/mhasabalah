@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, software engineer. I turn monoliths into modules.">
+  <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, backend software engineer, .NET. I turn monoliths into modules.">
 </picture></p>
 
 <p>
@@ -13,11 +13,10 @@
 
 ## Who am I?
 
-I'm a software engineer with 5+ years of building ERP, real-estate and e-commerce platforms. I work at an enterprise ERP company, splitting a multi-team monolith into modules that deploy on their own.
+I'm a backend engineer with 5+ years of building ERP, real-estate and e-commerce platforms in .NET. At an enterprise ERP company, I'm splitting a multi-team monolith into modules that deploy on their own.
 
 - **What I care about:** clear boundaries, messages that survive failure, and tests that prove a change is safe
-- **A result I'm proud of:** cutting month-end ERP reports from about 45 minutes to under 10 by rewriting the heaviest Oracle queries
-- **In open source:** I created **StarterKit** and contribute features to **Dawsha**
+- **A result I'm proud of:** month-end ERP reports went from about 45 minutes to under 10 after I rewrote the heaviest Oracle queries
 - **Where I started:** a computer engineering degree, building adders and multipliers in VHDL
 
 <p><picture>
@@ -27,18 +26,9 @@ I'm a software engineer with 5+ years of building ERP, real-estate and e-commerc
   <img src="assets/proof-light.svg" width="100%" alt="11 modules, 35 written architecture decisions and 24 test projects in StarterKit. 6 pull requests merged in Dawsha.">
 </picture></p>
 
-## Tech I use
-
-<p><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tech-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/tech-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
-  <img src="assets/tech-light.svg" width="100%" alt="Build: C#, .NET 10, Blazor, TypeScript, Vue.js. Store: PostgreSQL, SQL Server, Oracle, MongoDB, Redis. Run: RabbitMQ, Azure, Docker, GitHub Actions, Grafana.">
-</picture></p>
-
-Plus ASP.NET Core, EF Core, MassTransit, Azure Service Bus, Hangfire, gRPC, Bicep and OpenTelemetry.
-
 ## Best projects
+
+### What I created
 
 <p><a href="https://github.com/mhasabalah/StarterKit"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/starterkit-dark-narrow.svg">
@@ -49,18 +39,26 @@ Plus ASP.NET Core, EF Core, MassTransit, Azure Service Bus, Hangfire, gRPC, Bice
 
 Identity, multi-tenancy, billing, notifications and AI agents, built as separate modules that deploy together. [Read the docs](https://starterkit-docs.vercel.app/) or [browse the code](https://github.com/mhasabalah/StarterKit).
 
-### When things go wrong
+#### When things go wrong
 
 Features are the easy part. These are the questions I design for, and each answer links to the decision or test behind it.
 
 | What if... | StarterKit's answer |
 |---|---|
-| **the message broker is down?** | The message is already saved with the change, and a sweep delivers it later. [Decision 4](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0004-outbox-and-messaging-transports.md) |
-| **a query forgets its tenant filter?** | PostgreSQL row-level security is the second layer. [Decision 5](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0005-tenant-isolation-model.md) |
-| **the malware scanner stops responding?** | Uploads are refused and nothing is stored, but the API stays up. [Decision 15](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0015-malware-scanning-clamd-fail-closed.md) |
-| **a currency has no cents, or three decimals?** | Money is rounded by ISO 4217 rules in the domain. [Decision 17](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0017-money-precision-and-per-currency-rounding.md) |
-| **an AI agent wants to do something sensitive?** | A person approves that exact action, and the approval works once. [Decision 27](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0027-agent-approvals-triggers-and-policies.md) |
+| **the message broker is down?** | The message is already saved with the change, and a sweep delivers it later. [Outbox decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0004-outbox-and-messaging-transports.md) |
+| **a query forgets its tenant filter?** | PostgreSQL row-level security is the second layer. [Isolation decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0005-tenant-isolation-model.md) |
 | **a module reaches into another module?** | The architecture tests fail. [Boundary tests](https://github.com/mhasabalah/StarterKit/blob/master/src/Api.Tests/Architecture/ModuleBoundaryTests.cs) |
+| **an AI agent wants to do something sensitive?** | A person approves that exact action, and the approval works once. [Approval decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0027-agent-approvals-triggers-and-policies.md) |
+| **a customer pays in a currency with three decimals?** | Billing rounds by ISO 4217 rules, in the domain. [Money decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0017-money-precision-and-per-currency-rounding.md) |
+
+#### What comes with it
+
+<p>
+<a href="https://github.com/mhasabalah/StarterKit/tree/master/tools/claude/starterkit-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-plugin-dark.svg"><img src="assets/more-plugin-light.svg" width="400" alt="StarterKit plugin for Claude Code. 13 skills that teach an AI agent to follow the architecture."></picture></a>
+<a href="https://github.com/mhasabalah/StarterKit/blob/master/wiki/Getting-Started/Templates.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-templates-dark.svg"><img src="assets/more-templates-light.svg" width="400" alt="StarterKit templates for dotnet new. Start a new system, then add modules without touching the host."></picture></a>
+</p>
+
+### What I contribute to
 
 <p><a href="https://github.com/mfathy234/dawsha"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dawsha-dark-narrow.svg">
@@ -81,12 +79,21 @@ An open-source TypeScript and Electron app by [@mfathy234](https://github.com/mf
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-batecom-dark.svg"><img src="assets/more-batecom-light.svg" width="400" alt="BateCom, private code. A real-estate marketplace with listings and subscription billing, on .NET 9."></picture>
-<a href="https://github.com/mhasabalah/StarterKit/tree/master/tools/claude/starterkit-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-plugin-dark.svg"><img src="assets/more-plugin-light.svg" width="400" alt="StarterKit plugin for Claude Code. 13 skills that teach an AI agent to follow the architecture."></picture></a>
-<a href="https://github.com/mhasabalah/StarterKit/blob/master/wiki/Getting-Started/Templates.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-templates-dark.svg"><img src="assets/more-templates-light.svg" width="400" alt="StarterKit templates for dotnet new. Start a new system, then add modules without touching the host."></picture></a>
 <a href="https://github.com/mhasabalah/EshopModularMonolith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-eshop-dark.svg"><img src="assets/more-eshop-light.svg" width="400" alt="EshopModularMonolith. E-commerce modules that stay in sync through integration events."></picture></a>
 <a href="https://github.com/mhasabalah/ArabicReportQuestPdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-invoice-dark.svg"><img src="assets/more-invoice-light.svg" width="400" alt="ArabicReportQuestPdf. Right-to-left Arabic invoices, written in C# with QuestPDF."></picture></a>
 <a href="https://github.com/mhasabalah/VHDL-scr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-vhdl-dark.svg"><img src="assets/more-vhdl-light.svg" width="400" alt="Digital arithmetic in VHDL. Adders, multipliers and a divider, each with its own test bench."></picture></a>
 </p>
+
+## Tech I use
+
+<p><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tech-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/tech-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+  <img src="assets/tech-light.svg" width="100%" alt="Build: C#, .NET 10, Blazor, TypeScript, Vue.js. Store: PostgreSQL, SQL Server, Oracle, MongoDB, Redis. Run: RabbitMQ, Azure, Docker, GitHub Actions, Grafana.">
+</picture></p>
+
+Plus ASP.NET Core, EF Core, MassTransit, Azure Service Bus, Hangfire, gRPC, Bicep and OpenTelemetry.
 
 ## Contact me
 
