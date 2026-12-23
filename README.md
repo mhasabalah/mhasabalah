@@ -13,7 +13,7 @@ I'm a software engineer at an enterprise ERP company, splitting a multi-team ERP
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/proof-dark-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/proof-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg">
-  <img src="assets/proof-light.svg" width="100%" alt="11 modules, 36 written architecture decisions and 24 test projects in StarterKit. 6 pull requests merged in Dawsha.">
+  <img src="assets/proof-light.svg" width="100%" alt="11 modules, 35 written architecture decisions and 24 test projects in StarterKit. 6 pull requests merged in Dawsha.">
 </picture></p>
 
 ## Featured work
@@ -25,14 +25,20 @@ I'm a software engineer at an enterprise ERP company, splitting a multi-team ERP
   <img src="assets/starterkit-light.svg" width="100%" alt="StarterKit, creator. A modular monolith starter for ASP.NET Core 10.">
 </picture></a></p>
 
-Identity, multi-tenancy, billing, notifications and a transactional outbox, already in place. Good places to start reading:
+Identity, multi-tenancy, billing, notifications and AI agents, built as separate modules that deploy together. [Read the docs](https://starterkit-docs.vercel.app/) or [browse the code](https://github.com/mhasabalah/StarterKit).
 
-| Look at | What it shows |
+### When things go wrong
+
+Features are the easy part. These are the questions I design for, and each answer links to the decision or test behind it.
+
+| What if... | StarterKit's answer |
 |---|---|
-| [Architecture decisions](https://github.com/mhasabalah/StarterKit/tree/master/wiki/Decisions) | Why the system is built this way, one decision at a time |
-| [Architecture tests](https://github.com/mhasabalah/StarterKit/tree/master/src/Api.Tests/Architecture) | Architecture rules checked by tests, not only by review |
-| [Tenancy module](https://github.com/mhasabalah/StarterKit/tree/master/src/Modules/Tenancy) | Row-level security, with shared or dedicated databases |
-| [Identity module](https://github.com/mhasabalah/StarterKit/tree/master/src/Modules/Identity) | Passkeys, 2FA, OIDC and SAML single sign-on, SCIM |
+| **the message broker is down?** | The message is already saved with the change, and a sweep delivers it later. [Decision 4](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0004-outbox-and-messaging-transports.md) |
+| **a query forgets its tenant filter?** | PostgreSQL row-level security is the second layer. [Decision 5](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0005-tenant-isolation-model.md) |
+| **the malware scanner stops responding?** | Uploads are refused and nothing is stored, but the API stays up. [Decision 15](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0015-malware-scanning-clamd-fail-closed.md) |
+| **a currency has no cents, or three decimals?** | Money is rounded by ISO 4217 rules in the domain. [Decision 17](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0017-money-precision-and-per-currency-rounding.md) |
+| **an AI agent wants to do something sensitive?** | A person approves that exact action, and the approval works once. [Decision 27](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0027-agent-approvals-triggers-and-policies.md) |
+| **a module reaches into another module?** | The architecture tests fail. [Boundary tests](https://github.com/mhasabalah/StarterKit/blob/master/src/Api.Tests/Architecture/ModuleBoundaryTests.cs) |
 
 <p><a href="https://github.com/mfathy234/dawsha"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dawsha-dark-narrow.svg">
@@ -49,7 +55,16 @@ An open-source TypeScript and Electron app by [@mfathy234](https://github.com/mf
 | "In this chat", showing what a session used and changed | [#51](https://github.com/mfathy234/dawsha/pull/51), [#55](https://github.com/mfathy234/dawsha/pull/55), [#57](https://github.com/mfathy234/dawsha/pull/57) |
 | Claude account switching, with limits for every account | [#45](https://github.com/mfathy234/dawsha/pull/45), [#47](https://github.com/mfathy234/dawsha/pull/47) |
 
-**More code:** [EshopModularMonolith](https://github.com/mhasabalah/EshopModularMonolith), an e-commerce backend split into modules, and [ArabicReportQuestPdf](https://github.com/mhasabalah/ArabicReportQuestPdf), right-to-left Arabic invoices in C#.
+## More projects
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-batecom-dark.svg"><img src="assets/more-batecom-light.svg" width="400" alt="BateCom, private code. A real-estate marketplace with listings and subscription billing, on .NET 9."></picture>
+<a href="https://github.com/mhasabalah/StarterKit/tree/master/tools/claude/starterkit-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-plugin-dark.svg"><img src="assets/more-plugin-light.svg" width="400" alt="StarterKit plugin for Claude Code. 13 skills that teach an AI agent to follow the architecture."></picture></a>
+<a href="https://github.com/mhasabalah/StarterKit/blob/master/wiki/Getting-Started/Templates.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-templates-dark.svg"><img src="assets/more-templates-light.svg" width="400" alt="StarterKit templates for dotnet new. Start a new system, then add modules without touching the host."></picture></a>
+<a href="https://github.com/mhasabalah/EshopModularMonolith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-eshop-dark.svg"><img src="assets/more-eshop-light.svg" width="400" alt="EshopModularMonolith. E-commerce modules that stay in sync through integration events."></picture></a>
+<a href="https://github.com/mhasabalah/ArabicReportQuestPdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-invoice-dark.svg"><img src="assets/more-invoice-light.svg" width="400" alt="ArabicReportQuestPdf. Right-to-left Arabic invoices, written in C# with QuestPDF."></picture></a>
+<a href="https://github.com/mhasabalah/VHDL-scr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-vhdl-dark.svg"><img src="assets/more-vhdl-light.svg" width="400" alt="Digital arithmetic in VHDL. Adders, multipliers and a divider, each with its own test bench."></picture></a>
+</p>
 
 ## Tools I reach for
 
