@@ -5,9 +5,20 @@
   <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, software engineer, .NET and distributed systems. A module and its outbox commit in one transaction, a broker delivers at least once, and an idempotent consumer applies the message once.">
 </picture></p>
 
-I'm a software engineer at an enterprise ERP company, splitting a multi-team ERP monolith into independently deployable modules. In open source, I created **StarterKit** and contribute features to **Dawsha**.
+<p>
+<a href="https://www.linkedin.com/in/mohamed-hasabalah/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="40" alt="Connect on LinkedIn"></picture></a>
+<a href="https://starterkit-docs.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-docs-dark.svg"><img src="assets/btn-docs-light.svg" height="40" alt="StarterKit docs"></picture></a>
+<a href="https://github.com/mfathy234/dawsha/pulls?q=is%3Apr+author%3Amhasabalah+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-prs-dark.svg"><img src="assets/btn-prs-light.svg" height="40" alt="My merged Dawsha pull requests"></picture></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-hasabalah/) · [StarterKit docs](https://starterkit-docs.vercel.app/) · [My Dawsha pull requests](https://github.com/mfathy234/dawsha/pulls?q=is%3Apr+author%3Amhasabalah+is%3Amerged)
+## Who am I?
+
+I'm a software engineer with 5+ years of building ERP, real-estate and e-commerce platforms. I work at an enterprise ERP company, splitting a multi-team monolith into modules that deploy on their own.
+
+- **What I care about:** clear boundaries, messages that survive failure, and tests that prove a change is safe
+- **A result I'm proud of:** cutting month-end ERP reports from about 45 minutes to under 10 by rewriting the heaviest Oracle queries
+- **In open source:** I created **StarterKit** and contribute features to **Dawsha**
+- **Where I started:** a computer engineering degree, building adders and multipliers in VHDL
 
 <p><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/proof-dark-narrow.svg">
@@ -16,7 +27,18 @@ I'm a software engineer at an enterprise ERP company, splitting a multi-team ERP
   <img src="assets/proof-light.svg" width="100%" alt="11 modules, 35 written architecture decisions and 24 test projects in StarterKit. 6 pull requests merged in Dawsha.">
 </picture></p>
 
-## Featured work
+## Tech I use
+
+<p><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tech-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/tech-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+  <img src="assets/tech-light.svg" width="100%" alt="Build: C#, .NET 10, Blazor, TypeScript, Vue.js. Store: PostgreSQL, SQL Server, Oracle, MongoDB, Redis. Run: RabbitMQ, Azure, Docker, GitHub Actions, Grafana.">
+</picture></p>
+
+Plus ASP.NET Core, EF Core, MassTransit, Azure Service Bus, Hangfire, gRPC, Bicep and OpenTelemetry.
+
+## Best projects
 
 <p><a href="https://github.com/mhasabalah/StarterKit"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/starterkit-dark-narrow.svg">
@@ -55,7 +77,7 @@ An open-source TypeScript and Electron app by [@mfathy234](https://github.com/mf
 | "In this chat", showing what a session used and changed | [#51](https://github.com/mfathy234/dawsha/pull/51), [#55](https://github.com/mfathy234/dawsha/pull/55), [#57](https://github.com/mfathy234/dawsha/pull/57) |
 | Claude account switching, with limits for every account | [#45](https://github.com/mfathy234/dawsha/pull/45), [#47](https://github.com/mfathy234/dawsha/pull/47) |
 
-## More projects
+## Other projects
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-batecom-dark.svg"><img src="assets/more-batecom-light.svg" width="400" alt="BateCom, private code. A real-estate marketplace with listings and subscription billing, on .NET 9."></picture>
@@ -66,9 +88,11 @@ An open-source TypeScript and Electron app by [@mfathy234](https://github.com/mf
 <a href="https://github.com/mhasabalah/VHDL-scr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-vhdl-dark.svg"><img src="assets/more-vhdl-light.svg" width="400" alt="Digital arithmetic in VHDL. Adders, multipliers and a divider, each with its own test bench."></picture></a>
 </p>
 
-## Tools I reach for
+## Contact me
 
-- **Build:** C#, .NET 10, ASP.NET Core, EF Core, Blazor, TypeScript
-- **Connect:** RabbitMQ, MassTransit, Azure Service Bus, gRPC
-- **Store:** PostgreSQL, SQL Server, Oracle, MongoDB, Redis
-- **Run:** Azure, Docker, Bicep, GitHub Actions, OpenTelemetry, Grafana
+<p><a href="https://www.linkedin.com/in/mohamed-hasabalah/"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/contact-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/contact-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
+  <img src="assets/contact-light.svg" width="100%" alt="Let's talk backend. Message me on LinkedIn.">
+</picture></a></p>
