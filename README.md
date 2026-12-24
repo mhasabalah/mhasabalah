@@ -1,143 +1,83 @@
+# Mohamed Hasabalah
 
-<h1 align="center">Hi , I'm Mohamed Hasabalah <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineer;DS%20|%20AI%20|%20ML%20Enthusiast;.Net%20Developer;Always%20learning%20new%20things&center=true&width=500&height=50"></a>
+**Senior .NET Backend Engineer** · System design · Distributed systems
 
-<h3 font-size="20" align="center">A passionate Software Engineer.</h3>
+I build enterprise software in C# and .NET, with a focus on domain boundaries, reliable messaging, multi-tenant systems and engineering practices that make change safer. I've been building software since 2020, across ERP, real estate and e-commerce.
 
+[LinkedIn](https://www.linkedin.com/in/mohamed-hasabalah/) · [StarterKit](https://github.com/mhasabalah/StarterKit) · [My open-source contributions](https://github.com/mfathy234/dawsha/pulls?q=is%3Apr+author%3Amhasabalah+is%3Amerged)
 
-- 🌱 I’m currently learning **To be Extroverted** 
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="720" alt="Modular architecture: a monolith separates into modules.">
+</picture></p>
 
-- 👯 I’m looking to collaborate on **.Net Framework**
+## Engineering impact
 
-- 🤝 I’m looking for help with **Backend Design**
+- **Architecture:** help evolve a multi-team ERP codebase toward independently deployable services, with explicit module boundaries and integration contracts.
+- **Performance:** reduced month-end ERP report execution from roughly 45 minutes to under 10 by rewriting expensive Oracle queries.
+- **Delivery:** helped move report setup into runtime configuration, reducing delivery of new reports from a release cycle to the same day.
+- **Leadership:** mentored six engineers joining a distributed ERP codebase and helped establish code review standards.
 
-- 👨‍💻 All of my projects are available [@mhasabalah](github.com/mhasabalah)
+## Start here
 
-- 💬 Ask me about **System Designs and Philosophy 😆**
+### StarterKit · Creator
 
-- ⚡ Fun fact **Coding is a passion and not profession.**
+A reference architecture and reusable ASP.NET Core starter for modular SaaS systems. It separates identity, tenancy, billing, notifications and AI agents into modules within one deployable application.
 
-<details align="center">
-<summary>🔬 More about me</summary>
+**Explore the system:** [Architecture map](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Architecture/System-Design.md) · [Decision records](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/README.md) · [Architecture tests](https://github.com/mhasabalah/StarterKit/tree/master/src/Api.Tests/Architecture) · [CI status](https://github.com/mhasabalah/StarterKit/actions)
 
-<h2 align="center"><u><b>Knowledge Base</b></u></h2>
+**Try the template** with the required .NET SDK installed, from a parent directory:
 
-<h3 align="center">Languages</h3>
-<p align="center">
+```bash
+git clone https://github.com/mhasabalah/StarterKit.git
+dotnet new install ./StarterKit
+dotnet new starterkit -n StarterDemo -o StarterDemo --multitenancy shared
+```
 
-  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank"> 
-    <img src=https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white
-      alt="c#"/>
-  </a> 
-  
-   <a href="https://www.cplusplus.com/" target="_blank"> 
-    <img src=https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white
-      alt="c++"/>
-  </a> 
- 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-    <img src="https://img.shields.io/badge/Javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black"
-      alt="javascript"/> 
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank"> 
-    <img src="https://img.shields.io/badge/html-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"
-      alt="html5"/> 
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img src="https://img.shields.io/badge/css-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white"
-      alt="css3"/>
-  </a>
-  
-   <a href="https://pythonprogramming.net/" target="_blank">
-    <img src=https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen
-      alt="python"/>
-  </a>
-</p>
+See [template documentation](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Getting-Started/Templates.md) and the [configuration and verification guide](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Getting-Started/New-Project.md) for prerequisites and next steps. Check CI before building or deploying.
 
-<h3 align="center">Framework</h3>
-<p align="center">
-  <a href="https://dotnet.microsoft.com/" target="_blank">
-    <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".Net"/> 
-  </a>
-      <a href="https://getbootstrap.com" target="_blank">
-    <img src="https://img.shields.io/badge/bootstrap-7952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white"
-      alt="bootstrap"/>
-  </a>
-  <a href="https://jquery.com/" target="_blank">
-    <img src="https://img.shields.io/badge/jquery-0769AD.svg?style=for-the-badge&logo=jquery&logoColor=white" alt="jquery"/> 
-  </a>
-  
+[Documentation site](https://mhasabalah.github.io/StarterKit/) · [Claude Code plugin](https://github.com/mhasabalah/StarterKit/tree/master/tools/claude/starterkit-plugin)
 
-  
-</p>
-<h3 align="center">Version Control & CI/CD</h3>
-<p align="center">
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white"
-      alt="git"/>
-  </a>
-  <a href="https://github.com/ELanza-48" target="_blank">
-    <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
-  <a href="https://gitlab.com/Elanza-48" target="_blank">
-    <img src="https://img.shields.io/badge/gitlab-181717.svg?style=for-the-badge&logo=gitlab&logoColor=white"
-      alt="git"/>
-  </a>
-    <a href="https://www.docker.com/" target="_blank">
-    <img src="https://img.shields.io/badge/docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white"
-      alt="docker"/>
-  </a>
-  <a href="https://www.jenkins.io" target="_blank"> 
-    <img src="https://img.shields.io/badge/jenkins-D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white" alt="jenkins"/> 
-  </a>
-</p>
+<p><a href="https://github.com/mhasabalah/StarterKit"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/starterkit-dark.svg">
+  <img src="assets/starterkit-light.svg" width="720" alt="StarterKit modular monolith architecture.">
+</picture></a></p>
 
-<h3 align="center">Preferred IDEs  & Tools :</h3>
-<p align="center"> 
-  <a href="https://eclipse.org" target="_blank">
-    <img src="https://img.shields.io/badge/eclipse-2C2255.svg?style=for-the-badge&logo=eclipse&logoColor=white" alt="eclipse IDE"/> 
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank">
-    <img src="https://img.shields.io/badge/vscode-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="vsCode"/> 
-  </a>
-  <a href="https://www.jetbrains.com/" target="_blank">
-    <img src="https://img.shields.io/badge/jetbrains%20IDE-000000.svg?style=for-the-badge&logo=jetbrains&logoColor=white" alt="jetbrains" />
-  </a>
-  <a href="https://postman.com" target="_blank"> 
-    <img src="https://img.shields.io/badge/postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white" alt="postman"/>
-  </a>
-  <a href="https://www.virtualbox.org/" target="_blank">
-    <img src="https://img.shields.io/badge/virtualbox-183A61.svg?style=for-the-badge&logo=virtualbox&logoColor=white"
-      alt="virtualbox"/>
-  </a>
-  <a href="https://ubuntu.com/" target="_blank"> 
-    <img src="https://img.shields.io/badge/ubuntu-E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white" alt="ubuntu"/>
-  </a>
-</p>
-</details>
+### When things go wrong
 
-<div align="center">
-  <h3>Connect with me</h3>
-  <div>
-    <a  href="https://www.linkedin.com/in/mohamed-hasabalah/" target="_blank">
-      <img src="https://img.shields.io/badge/Linked%20In-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="mohamed-hasabalah"/>
-    </a>
-  </div>
-</div>
+These are the failure cases I design for. Each links to the decision or test behind it.
 
-----
+- **The broker is down.** Persist the integration event with the business change; relay retries and idempotent consumers handle at-least-once delivery. [Outbox decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0004-outbox-and-messaging-transports.md)
+- **A query misses its tenant filter.** PostgreSQL row-level security adds a second boundary for tenant-scoped tables. [Isolation decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0005-tenant-isolation-model.md)
+- **A module crosses an implementation boundary.** Architecture tests reject prohibited dependencies. [Boundary tests](https://github.com/mhasabalah/StarterKit/blob/master/src/Api.Tests/Architecture/ModuleBoundaryTests.cs)
+- **An AI agent proposes a sensitive action.** Bind human approval to the exact payload, recheck permissions and consume approval once. [Approval decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0027-agent-approvals-triggers-and-policies.md)
+- **A currency has three decimal places.** Preserve decimal precision in storage and apply currency-specific rounding in the domain. [Money decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0017-money-precision-and-per-currency-rounding.md)
 
-<div align="center">
-<h2 align="center" style="margin: 5px 10px;">Github stats:</h2> 
+## Dawsha · Open-source contributor
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-</picture>
-  
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=mhasasbalah&label=Profile%20views&color=0e75b6&style=plastic" alt="mhasasbalah" /> </p>
-<hr/>
+A TypeScript and Electron desktop application by [@mfathy234](https://github.com/mfathy234) for managing AI coding agent sessions. I contribute to session visibility, human review and account workflows.
 
-Credit: [Mohamed Hasabalah](https://github.com/mhasabalah)
+- **Home dashboard:** surface active sessions and work that needs attention. [PR #71](https://github.com/mfathy234/dawsha/pull/71)
+- **Session diffs:** track agent-generated changes and make them reviewable before committing. [#51](https://github.com/mfathy234/dawsha/pull/51) · [#55](https://github.com/mfathy234/dawsha/pull/55) · [#57](https://github.com/mfathy234/dawsha/pull/57)
+- **Account workflows:** Claude account switching and per-account usage visibility. [#45](https://github.com/mfathy234/dawsha/pull/45) · [#47](https://github.com/mfathy234/dawsha/pull/47)
+
+<p><a href="https://github.com/mfathy234/dawsha"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dawsha-dark.svg">
+  <img src="assets/dawsha-light.svg" width="720" alt="Dawsha desktop application for AI coding agents.">
+</picture></a></p>
+
+## Other selected work
+
+- [EshopModularMonolith](https://github.com/mhasabalah/EshopModularMonolith) — e-commerce modules connected through integration events.
+- [ArabicReportQuestPdf](https://github.com/mhasabalah/ArabicReportQuestPdf) — right-to-left Arabic invoice generation using QuestPDF and C#.
+
+## Technology & architecture
+
+- **Backend:** C#, .NET, ASP.NET Core, EF Core, MassTransit, Hangfire
+- **Data & messaging:** PostgreSQL, SQL Server, Oracle, Redis, RabbitMQ
+- **Delivery & reliability:** Azure, Azure DevOps, GitHub Actions, Docker, Bicep, OpenTelemetry, Grafana
+- **Design:** DDD, CQRS, modular architecture, distributed systems, tenant isolation, automated testing
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-hasabalah/) · [GitHub projects](https://github.com/mhasabalah?tab=repositories)
