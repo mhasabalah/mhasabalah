@@ -1,112 +1,83 @@
+# Mohamed Hasabalah
+
+**Senior .NET Backend Engineer** · System design · Distributed systems
+
+I build enterprise software in C# and .NET, with a focus on domain boundaries, reliable messaging, multi-tenant systems and engineering practices that make change safer. I've been building software since 2020, across ERP, real estate and e-commerce.
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-hasabalah/) · [StarterKit](https://github.com/mhasabalah/StarterKit) · [My open-source contributions](https://github.com/mfathy234/dawsha/pulls?q=is%3Apr+author%3Amhasabalah+is%3Amerged)
+
 <p><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, backend software engineer, .NET. I turn monoliths into modules.">
+  <img src="assets/hero-light.svg" width="720" alt="Modular architecture: a monolith separates into modules.">
 </picture></p>
-
-<p>
-<a href="https://www.linkedin.com/in/mohamed-hasabalah/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="40" alt="Connect on LinkedIn"></picture></a>
-<a href="https://starterkit-docs.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-docs-dark.svg"><img src="assets/btn-docs-light.svg" height="40" alt="StarterKit docs"></picture></a>
-<a href="https://github.com/mfathy234/dawsha/pulls?q=is%3Apr+author%3Amhasabalah+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-prs-dark.svg"><img src="assets/btn-prs-light.svg" height="40" alt="My merged Dawsha pull requests"></picture></a>
-</p>
-
-# Senior .NET Backend Engineer
-
-**System design · Distributed systems · Reliable software delivery**
-
-I've been building software since 2020, primarily in C# and .NET, across enterprise ERP, real estate and e-commerce. My focus is turning complex business requirements into maintainable systems with explicit domain boundaries, reliable messaging and testable behavior.
 
 ## Engineering impact
 
-- **Architecture:** help evolve a multi-team ERP codebase toward independently deployable services, with clear module ownership and integration contracts.
-- **Performance:** reduced month-end ERP report execution from roughly 45 minutes to under 10 by rewriting the most expensive Oracle queries.
-- **Delivery:** helped introduce configurable reporting so new reports could be delivered the same day rather than waiting for a release.
-- **Engineering quality:** mentor engineers and contribute to architecture decisions, code review standards and maintainability across a shared codebase.
+- **Architecture:** help evolve a multi-team ERP codebase toward independently deployable services, with explicit module boundaries and integration contracts.
+- **Performance:** reduced month-end ERP report execution from roughly 45 minutes to under 10 by rewriting expensive Oracle queries.
+- **Delivery:** helped move report setup into runtime configuration, reducing delivery of new reports from a release cycle to the same day.
+- **Leadership:** mentored six engineers joining a distributed ERP codebase and helped establish code review standards.
 
-<p><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/proof-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/proof-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg">
-  <img src="assets/proof-light.svg" width="100%" alt="11 modules, 35 written architecture decisions and 24 test projects in StarterKit. 6 pull requests merged in Dawsha.">
-</picture></p>
-
-## Selected open-source work
+## Start here
 
 ### StarterKit · Creator
 
+A reference architecture and reusable ASP.NET Core starter for modular SaaS systems. It separates identity, tenancy, billing, notifications and AI agents into modules within one deployable application.
+
+**Explore the system:** [Architecture map](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Architecture/System-Design.md) · [Decision records](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/README.md) · [Architecture tests](https://github.com/mhasabalah/StarterKit/tree/master/src/Api.Tests/Architecture) · [CI status](https://github.com/mhasabalah/StarterKit/actions)
+
+**Try the template** with the required .NET SDK installed, from a parent directory:
+
+```bash
+git clone https://github.com/mhasabalah/StarterKit.git
+dotnet new install ./StarterKit
+dotnet new starterkit -n StarterDemo -o StarterDemo --multitenancy shared
+```
+
+See [template documentation](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Getting-Started/Templates.md) and the [configuration and verification guide](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Getting-Started/New-Project.md) for prerequisites and next steps. Check CI before building or deploying.
+
+[Documentation site](https://mhasabalah.github.io/StarterKit/) · [Claude Code plugin](https://github.com/mhasabalah/StarterKit/tree/master/tools/claude/starterkit-plugin)
+
 <p><a href="https://github.com/mhasabalah/StarterKit"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/starterkit-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/starterkit-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/starterkit-dark.svg">
-  <img src="assets/starterkit-light.svg" width="100%" alt="StarterKit, creator. A modular monolith starter for ASP.NET Core 10.">
+  <img src="assets/starterkit-light.svg" width="720" alt="StarterKit modular monolith architecture.">
 </picture></a></p>
 
-A reference architecture and reusable ASP.NET Core starter for modular SaaS systems. Identity, multi-tenancy, billing, notifications and AI agents have explicit boundaries within one deployable application.
+### When things go wrong
 
-[Documentation](https://starterkit-docs.vercel.app/) · [Source code](https://github.com/mhasabalah/StarterKit) · [Architecture decisions](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/README.md)
+These are the failure cases I design for. Each links to the decision or test behind it.
 
-#### When things go wrong
+- **The broker is down.** Persist the integration event with the business change; relay retries and idempotent consumers handle at-least-once delivery. [Outbox decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0004-outbox-and-messaging-transports.md)
+- **A query misses its tenant filter.** PostgreSQL row-level security adds a second boundary for tenant-scoped tables. [Isolation decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0005-tenant-isolation-model.md)
+- **A module crosses an implementation boundary.** Architecture tests reject prohibited dependencies. [Boundary tests](https://github.com/mhasabalah/StarterKit/blob/master/src/Api.Tests/Architecture/ModuleBoundaryTests.cs)
+- **An AI agent proposes a sensitive action.** Bind human approval to the exact payload, recheck permissions and consume approval once. [Approval decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0027-agent-approvals-triggers-and-policies.md)
+- **A currency has three decimal places.** Preserve decimal precision in storage and apply currency-specific rounding in the domain. [Money decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0017-money-precision-and-per-currency-rounding.md)
 
-I design for failure cases, not just the happy path. Each example links to an architecture decision or test.
+## Dawsha · Open-source contributor
 
-| What if... | StarterKit's answer |
-|---|---|
-| **the message broker is down?** | The event is saved in the same transaction as the business change. The relay retries, and idempotent consumers handle at-least-once delivery. [Outbox decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0004-outbox-and-messaging-transports.md) |
-| **a query forgets its tenant filter?** | PostgreSQL row-level security adds a second boundary for tenant-scoped tables. [Isolation decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0005-tenant-isolation-model.md) |
-| **a module reaches into another module?** | Architecture tests reject prohibited implementation dependencies between modules. [Boundary tests](https://github.com/mhasabalah/StarterKit/blob/master/src/Api.Tests/Architecture/ModuleBoundaryTests.cs) |
-| **an AI agent wants to do something sensitive?** | Sensitive actions require payload-bound human approval; permissions are rechecked and approval is consumed once. [Approval decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0027-agent-approvals-triggers-and-policies.md) |
-| **a customer pays in a currency with three decimals?** | Billing preserves decimal precision and applies currency-specific rounding in the domain. [Money decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0017-money-precision-and-per-currency-rounding.md) |
+A TypeScript and Electron desktop application by [@mfathy234](https://github.com/mfathy234) for managing AI coding agent sessions. I contribute to session visibility, human review and account workflows.
 
-#### Developer experience
-
-<p>
-<a href="https://github.com/mhasabalah/StarterKit/tree/master/tools/claude/starterkit-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-plugin-dark.svg"><img src="assets/more-plugin-light.svg" width="400" alt="StarterKit plugin for Claude Code. 13 skills that teach an AI agent to follow the architecture."></picture></a>
-<a href="https://github.com/mhasabalah/StarterKit/blob/master/wiki/Getting-Started/Templates.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-templates-dark.svg"><img src="assets/more-templates-light.svg" width="400" alt="StarterKit templates for dotnet new. Start a new system, then add modules without touching the host."></picture></a>
-</p>
-
-### Dawsha · Contributor
+- **Home dashboard:** surface active sessions and work that needs attention. [PR #71](https://github.com/mfathy234/dawsha/pull/71)
+- **Session diffs:** track agent-generated changes and make them reviewable before committing. [#51](https://github.com/mfathy234/dawsha/pull/51) · [#55](https://github.com/mfathy234/dawsha/pull/55) · [#57](https://github.com/mfathy234/dawsha/pull/57)
+- **Account workflows:** Claude account switching and per-account usage visibility. [#45](https://github.com/mfathy234/dawsha/pull/45) · [#47](https://github.com/mfathy234/dawsha/pull/47)
 
 <p><a href="https://github.com/mfathy234/dawsha"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dawsha-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/dawsha-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/dawsha-dark.svg">
-  <img src="assets/dawsha-light.svg" width="100%" alt="Dawsha, contributor. One desktop window for all your AI coding agents.">
+  <img src="assets/dawsha-light.svg" width="720" alt="Dawsha desktop application for AI coding agents.">
 </picture></a></p>
 
-An open-source TypeScript and Electron desktop app by [@mfathy234](https://github.com/mfathy234) for managing AI coding agent sessions. My contributions focus on session visibility, reviewability and account workflows.
+## Other selected work
 
-| Contribution | Merged pull requests |
-|---|---|
-| Customizable Home dashboard that brings active sessions into one view | [#71](https://github.com/mfathy234/dawsha/pull/71) |
-| Read-only session diffs and change tracking so developers can review agent-generated changes before committing | [#51](https://github.com/mfathy234/dawsha/pull/51), [#55](https://github.com/mfathy234/dawsha/pull/55), [#57](https://github.com/mfathy234/dawsha/pull/57) |
-| Claude account switching and per-account usage visibility | [#45](https://github.com/mfathy234/dawsha/pull/45), [#47](https://github.com/mfathy234/dawsha/pull/47) |
-
-## Other selected projects
-
-<p>
-<a href="https://github.com/mhasabalah/EshopModularMonolith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-eshop-dark.svg"><img src="assets/more-eshop-light.svg" width="400" alt="EshopModularMonolith. E-commerce modules that stay in sync through integration events."></picture></a>
-<a href="https://github.com/mhasabalah/ArabicReportQuestPdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-invoice-dark.svg"><img src="assets/more-invoice-light.svg" width="400" alt="ArabicReportQuestPdf. Right-to-left Arabic invoices, written in C# with QuestPDF."></picture></a>
-</p>
+- [EshopModularMonolith](https://github.com/mhasabalah/EshopModularMonolith) — e-commerce modules connected through integration events.
+- [ArabicReportQuestPdf](https://github.com/mhasabalah/ArabicReportQuestPdf) — right-to-left Arabic invoice generation using QuestPDF and C#.
 
 ## Technology & architecture
 
-<p><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tech-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/tech-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
-  <img src="assets/tech-light.svg" width="100%" alt="Build: C#, .NET 10, Blazor, TypeScript, Vue.js. Store: PostgreSQL, SQL Server, Oracle, MongoDB, Redis. Run: RabbitMQ, Azure, Docker, GitHub Actions, Grafana.">
-</picture></p>
-
-**Architectural focus:** DDD, modular and distributed systems, event-driven integration, tenant isolation, automated testing and observability.
-
-**Backend & delivery:** ASP.NET Core, EF Core, MassTransit, Hangfire, Azure DevOps, Bicep and OpenTelemetry.
+- **Backend:** C#, .NET, ASP.NET Core, EF Core, MassTransit, Hangfire
+- **Data & messaging:** PostgreSQL, SQL Server, Oracle, Redis, RabbitMQ
+- **Delivery & reliability:** Azure, Azure DevOps, GitHub Actions, Docker, Bicep, OpenTelemetry, Grafana
+- **Design:** DDD, CQRS, modular architecture, distributed systems, tenant isolation, automated testing
 
 ## Connect
 
-<p><a href="https://www.linkedin.com/in/mohamed-hasabalah/"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/contact-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/contact-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
-  <img src="assets/contact-light.svg" width="100%" alt="Let's talk backend. Message me on LinkedIn.">
-</picture></a></p>
+[LinkedIn](https://www.linkedin.com/in/mohamed-hasabalah/) · [GitHub projects](https://github.com/mhasabalah?tab=repositories)
