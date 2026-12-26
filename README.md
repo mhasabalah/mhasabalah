@@ -1,67 +1,78 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/hero?username=mhasabalah&theme=github-dark&style=aura">
-    <img src="https://www.gitskins.com/api/section/hero?username=mhasabalah&theme=github-dark&style=aura&mode=light" width="100%" alt="Mohamed Hasabalah, software engineer">
-  </picture>
-</p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, senior software engineer. A pixel engineer types at a desk while one large block separates into six modules joined by an event bus.">
+</picture></p>
 
-<h3 align="center">Senior .NET Backend Engineer · System Design · Distributed Systems</h3>
+I turn monoliths into modules. For 6+ years I've built ERP, logistics and real-estate platforms in .NET across Egypt and Saudi Arabia, with clear boundaries, messaging that survives failure, and AI agents held to the same merge bar as people.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-hasabalah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://starterkit-docs.vercel.app/"><img src="https://img.shields.io/badge/StarterKit_docs-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="StarterKit documentation"></a>
-  <a href="https://github.com/mfathy234/dawsha/pulls?q=is%3Apr+author%3Amhasabalah+is%3Amerged"><img src="https://img.shields.io/badge/Open--source_PRs-24292F?style=for-the-badge&logo=github&logoColor=white" alt="My merged open-source pull requests"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/mohamed-hasabalah/) · [StarterKit docs](https://starterkit-docs.vercel.app/) · [My merged pull requests](https://github.com/mfathy234/dawsha/pulls?q=is%3Apr+author%3Amhasabalah+is%3Amerged)
 
-I build enterprise software in C# and .NET, with a focus on clear domain boundaries, reliable messaging and multi-tenant systems. I've been building software since 2020, across ERP, real estate and e-commerce.
+## Systems that keep working
 
-## Engineering impact
+<p><a href="https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0004-outbox-and-messaging-transports.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/messages-dark.svg">
+  <img src="assets/messages-light.svg" width="100%" alt="A pixel rabbit carries a message from a service to its outbox. The broker goes down, the message waits safely, then the broker recovers and the consumer applies it once.">
+</picture></a></p>
 
-- **Architecture:** helping a multi-team ERP codebase move toward independently deployable services, with explicit module boundaries.
-- **Performance:** cut month-end ERP reports from about 45 minutes to under 10 by rewriting the heaviest Oracle queries.
-- **Delivery:** helped move report setup into runtime configuration, so new reports ship the same day instead of waiting for a release.
-- **Leadership:** mentored six engineers joining a distributed ERP codebase and helped establish code review standards.
+- **Architecture:** re-architected 6 core ERP modules from a shared-database monolith into independently deployable services
+- **Performance:** cut month-end reporting from about 45 minutes to under 10 by rewriting the heaviest Oracle queries
+- **Delivery:** took new reports from a release cycle to same-day configuration
+- **AI in production:** shipped an LLM-backed feature with structured outputs, retries, fallbacks and a cost budget
+- **Leadership:** mentored 6 engineers onto a distributed codebase and set its review standard
 
-## Featured projects
+## Career path
 
-### [StarterKit](https://github.com/mhasabalah/StarterKit) · Creator
+<p><a href="https://www.linkedin.com/in/mohamed-hasabalah/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
+  <img src="assets/career-light.svg" width="100%" alt="Career path as four rising platforms: 2020 INNOTECH, junior. 2022 EL-SAFA, engineer. 2023 MSDC, mid-level. 2024 MicrotecSaudi, senior.">
+</picture></a></p>
 
-A modular monolith starter for ASP.NET Core 10. Identity, multi-tenancy, billing, notifications and AI agents are separate modules that deploy together.
+## Projects
 
-- **Messages survive a broker outage** through a transactional outbox. [Decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0004-outbox-and-messaging-transports.md)
-- **Tenants stay isolated** with PostgreSQL row-level security as a second layer. [Decision](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0005-tenant-isolation-model.md)
-- **Module boundaries are enforced** by architecture tests. [Tests](https://github.com/mhasabalah/StarterKit/blob/master/src/Api.Tests/Architecture/ModuleBoundaryTests.cs)
+<p><a href="https://github.com/mhasabalah/StarterKit"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/starterkit-dark.svg">
+  <img src="assets/starterkit-light.svg" width="100%" alt="StarterKit: eleven modules drop into one application, with an empty slot for yours. Identity, tenancy, billing, catalog, search, shipping, AI agents, webhooks, files, notification and data import.">
+</picture></a></p>
 
-### [Dawsha](https://github.com/mfathy234/dawsha) · Contributor
+**[StarterKit](https://github.com/mhasabalah/StarterKit)** · Creator. A modular monolith starter for ASP.NET Core 10. Tenants stay isolated by [row-level security](https://github.com/mhasabalah/StarterKit/blob/master/wiki/Decisions/0005-tenant-isolation-model.md), and module boundaries are enforced by [architecture tests](https://github.com/mhasabalah/StarterKit/blob/master/src/Api.Tests/Architecture/ModuleBoundaryTests.cs).
 
-A TypeScript and Electron desktop app by [@mfathy234](https://github.com/mfathy234) for managing AI coding agent sessions.
+<p><a href="https://github.com/mfathy234/dawsha"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dawsha-dark.svg">
+  <img src="assets/dawsha-light.svg" width="100%" alt="Dawsha: three AI coding agents side by side. Two are running and one asks a person to review its diff.">
+</picture></a></p>
 
-- **Home dashboard** for active sessions and work that needs attention. [#71](https://github.com/mfathy234/dawsha/pull/71)
-- **Session diffs** that make agent changes reviewable before committing. [#51](https://github.com/mfathy234/dawsha/pull/51) · [#55](https://github.com/mfathy234/dawsha/pull/55) · [#57](https://github.com/mfathy234/dawsha/pull/57)
-- **Account switching** with usage shown per account. [#45](https://github.com/mfathy234/dawsha/pull/45) · [#47](https://github.com/mfathy234/dawsha/pull/47)
+**[Dawsha](https://github.com/mfathy234/dawsha)** · Contributor. A desktop app by [@mfathy234](https://github.com/mfathy234) for running AI coding agents. I built the [Home dashboard](https://github.com/mfathy234/dawsha/pull/71), the ["In this chat"](https://github.com/mfathy234/dawsha/pull/51) view of what a session changed, and [Claude account switching](https://github.com/mfathy234/dawsha/pull/45).
 
-### More work
+**More:** [EshopModularMonolith](https://github.com/mhasabalah/EshopModularMonolith), e-commerce modules connected by integration events · [ArabicReportQuestPdf](https://github.com/mhasabalah/ArabicReportQuestPdf), right-to-left Arabic invoices in C#
 
-- [EshopModularMonolith](https://github.com/mhasabalah/EshopModularMonolith): e-commerce modules connected through integration events
-- [ArabicReportQuestPdf](https://github.com/mhasabalah/ArabicReportQuestPdf): right-to-left Arabic invoices in C# with QuestPDF
+## Tech I use
 
-## Tech I work with
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+  <img src="assets/tech-light.svg" width="100%" alt="Technologies on two conveyor belts: C#, .NET, BLAZOR, TYPESCRIPT, VUE, POSTGRESQL, SQL SERVER, ORACLE, MONGODB, RABBITMQ, MASSTRANSIT, REDIS, AZURE, DOCKER, BICEP, GITHUB ACTIONS, GRAFANA, OPENTELEMETRY.">
+</picture></p>
 
-| Area | Tools |
-|---|---|
-| **Backend** | C#, .NET, ASP.NET Core, EF Core, MassTransit, Hangfire |
-| **Data and messaging** | PostgreSQL, SQL Server, Oracle, Redis, RabbitMQ |
-| **Cloud and delivery** | Azure, Azure DevOps, GitHub Actions, Docker, Bicep |
-| **Observability** | OpenTelemetry, Grafana |
-| **Design** | DDD, CQRS, modular architecture, tenant isolation, automated testing |
+<details>
+<summary>Full list</summary>
+
+- **Backend:** C#, ASP.NET Core, EF Core, gRPC, MediatR, Hangfire, .NET Aspire
+- **Frontend:** Blazor, TypeScript, Vue.js
+- **Messaging:** RabbitMQ, MassTransit, Azure Service Bus
+- **Data:** PostgreSQL, SQL Server, Oracle, MongoDB, EventStoreDB, Redis
+- **Cloud and delivery:** Azure, Bicep, Docker, GitHub Actions, Azure DevOps
+- **Observability and testing:** OpenTelemetry, Prometheus, Grafana, Serilog, xUnit, Testcontainers
+- **AI tooling:** Claude Code, Codex, MCP servers, custom skills and plugins
+
+</details>
 
 ## Activity
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=mhasabalah&theme=github-dark&style=aura">
-    <img src="https://www.gitskins.com/api/section/heatmap?username=mhasabalah&theme=github-dark&style=aura&mode=light" width="100%" alt="Mohamed Hasabalah's GitHub contributions over the last year">
-  </picture>
-</p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=mhasabalah&theme=github-dark&style=aura">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mhasabalah&theme=github-dark&style=aura&mode=light" width="100%" alt="Mohamed Hasabalah's GitHub contributions over the last year">
+</picture></p>
 
-<p align="center">Want to talk .NET or system design? <a href="https://www.linkedin.com/in/mohamed-hasabalah/">Message me on LinkedIn</a>.</p>
+<p><a href="https://www.linkedin.com/in/mohamed-hasabalah/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
+  <img src="assets/contact-light.svg" width="100%" alt="Let's build something. Message me on LinkedIn.">
+</picture></a></p>
