@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, senior software engineer. A pixel engineer types at a desk while one large block separates into six modules joined by an event bus.">
+  <img src="assets/hero-light.svg" width="100%" alt="Mohamed Hasabalah, senior software engineer. A pixel portrait of Mohamed, with wavy black hair and a white shirt, types at a desk while one large block separates into six modules joined by an event bus.">
 </picture></p>
 
 I turn monoliths into modules. For 6+ years I've built ERP, logistics and real-estate platforms in .NET across Egypt and Saudi Arabia, with clear boundaries, messaging that survives failure, and AI agents held to the same merge bar as people.
@@ -64,13 +64,6 @@ I turn monoliths into modules. For 6+ years I've built ERP, logistics and real-e
 - **AI tooling:** Claude Code, Codex, MCP servers, custom skills and plugins
 
 </details>
-
-## Activity
-
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=mhasabalah&theme=github-dark&style=aura">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mhasabalah&theme=github-dark&style=aura&mode=light" width="100%" alt="Mohamed Hasabalah's GitHub contributions over the last year">
-</picture></p>
 
 <p><a href="https://www.linkedin.com/in/mohamed-hasabalah/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
